@@ -9,29 +9,29 @@ int main(){
     std::cin>>restaurant_rating;
     if (restaurant_rating < 1 || restaurant_rating > 50) { 
             std::cout << "Please Just Rate Between 1 to 50" << std::endl; 
-            continue; // Program band karne ke bajaye agle customer ke paas jayega
+            continue; 
         }
 
         switch (restaurant_rating) {
             case 1 ... 10:
                 std::cout << "You Gave our Restaurant 1 Star" << std::endl;
-                x++; // 1 star ki ginti badhi
+                x++; 
                 break;
             case 11 ... 20:
                 std::cout << "You Gave Our Restaurant 2 Star" << std::endl;
-                n++; // 2 star ki ginti badhi
+                n++; 
                 break;
             case 21 ... 30:
                 std::cout << "You Gave Our Restaurant 3 Star" << std::endl;
-                d++; // 3 star ki ginti badhi
+                d++; 
                 break;
             case 31 ... 40:
                 std::cout << "You Gave Our Restaurant 4 Star" << std::endl;
-                c++; // 4 star ki ginti badhi
+                c++; 
                 break;
             case 41 ... 50:
                 std::cout << "You Gave Our Restaurant 5 Star" << std::endl;
-                b++; // 5 star ki ginti badhi
+                b++; 
                 break;
         } }
 }
