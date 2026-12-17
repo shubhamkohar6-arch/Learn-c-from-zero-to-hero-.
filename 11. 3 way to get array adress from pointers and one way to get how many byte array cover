@@ -1,0 +1,17 @@
+#include <iostream> 
+using namespace std;
+int main(){
+    //first way
+    std::string arr [10] = {};
+    string *prr ;
+    cout<< (prr = &arr[0]) << endl;
+    // second way
+    string *kk = &arr[0];
+    cout<< arr << endl;
+    // third way
+    string *ppkk = arr;
+    cout<< ppkk << endl;
+    // one way to get how many byte sapec array contain
+    cout<< sizeof(arr);
+}
+    
