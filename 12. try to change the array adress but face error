@@ -1,0 +1,14 @@
+#include <iostream> 
+using namespace std;
+int main(){
+    // lets try to change the arr {arr = arr + 1}
+    string arr[] = {"rohan"};
+    arr = arr + 1;
+    
+    /*This will give us an error because the address of arr—or the address of any variable—is stored in the symbol table.
+     If we try to change it, the compiler will give us an 'incompatible type' error because changing
+      any address in the symbol table is not possible, and it is a bad practice. However, it would be wrong 
+      to say that we cannot change the address of anything at all. An array acts like a constant pointer; we can change its 
+      address indirectly using a pointer like ptr = ptr + 1, but we cannot change the address of the array directly*/
+    return 0;
+}
